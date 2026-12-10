@@ -1,0 +1,276 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage[top=0.35in, bottom=0.35in, left=0.6in, right=0.6in]{geometry}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage{enumitem}
+
+% Clean, balanced list spacing with grid alignment
+\setlist[itemize]{topsep=1.5pt, itemsep=3pt, parsep=0pt, partopsep=0pt}
+
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{setspace}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{\item\small{{#1}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      {#2} & \textit{\small #3} \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+\newcommand{\resumeOneLineHeading}[4]{
+  \vspace{1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1}, \textit{#2} & \small #3 $|$ #4 \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{
+  \begin{itemize}[leftmargin=0.15in, label={}]
+}
+
+\newcommand{\resumeSubHeadingListEnd}{
+  \end{itemize}
+}
+
+\newcommand{\resumeItemListStart}{
+  \begin{itemize}[leftmargin=0.25in]
+}
+
+\newcommand{\resumeItemListEnd}{
+  \end{itemize}\vspace{-3pt}
+}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+\setstretch{0.95}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge Pablo Leyva} \\ \vspace{1pt}
+    \small
+    \href{mailto:pl33@njit.edu}{\underline{pl33@njit.edu}} $|$
+    908-525-6062 $|$
+    \href{https://linkedin.com/in/pablo-leyva}{\underline{linkedin.com/in/pablo-leyva}} $|$
+    \href{https://pabloleyva.io}{\underline{pabloleyva.io}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \item
+      \textbf{New Jersey Institute of Technology} \hfill Newark, NJ \\
+      B.S. Applied Mathematics \& Computer Science \hfill Expected: May 2027
+
+      \resumeItem{Coursework: Data Structures \& Algorithms, Software Engineering, Database Systems, Machine Learning, Neurosymbolic AI, Explainable AI, Deep Learning, Reinforcement Learning}
+
+  \resumeSubHeadingListEnd
+  \vspace{-5pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+      \resumeOneLineHeading
+      {Research Engineer}
+      {Mechanistic Interpretability Lab \href{https://kieranamurphy.com/}{ \scriptsize\textcolor{gray!90}{\faExternalLink*}} }
+      {August 2026 -- Present}
+      {Newark, NJ}
+
+      \vspace{5pt}
+
+      \resumeItemListStart
+      \resumeItem{Advised by Kieran Murphy to build a \textbf{PyTorch} pipeline classifying all \textbf{144 GPT-2 attention heads} by cross-checking in \textbf{TransformerLens} and \textbf{Hugging Face} to quantify no-op attention behavior; 74\% default to the BOS sink.}
+      \resumeItem{Re-ran on 3,000 sequences of rare, common and byte-free tokens; 15 heads shifted oppositely in early and late layers.}
+      \resumeItem{Running \textbf{causal experiments} of 1.2M sequences to isolate attention shift.}
+      \resumeItemListEnd
+
+    \resumeOneLineHeading
+      {AI/ML Intern}
+      {Apple}
+      {May 2026 -- Aug 2026}
+      {Cupertino, CA}
+
+      \vspace{5pt}
+
+      \resumeItemListStart
+      % TODO placeholders: 86%, 50 scenarios; confirm the agent was built, not just designed
+      \resumeItem{Built a \textbf{proactive multimodal commerce agent} grounded in \textbf{Apple Wallet} Event Pass data}
+      % TODO placeholder: 91% reference-resolution accuracy
+      \resumeItem{Integrated ASR and \textbf{On-Screen Awareness} into \textbf{multimodal LLM prompts}; \textbf{91\%} reference-resolution accuracy.}
+      % TODO placeholder: 31/40 tasks; confirm it was prototyped, not just proposed
+      \resumeItem{Prototyped a \textbf{speech-enabled agent runtime} with \textbf{recursive sub-agents}, \textbf{tool orchestration}: \textbf{31/40} tasks.}
+      \resumeItemListEnd
+
+    \resumeOneLineHeading
+      {Machine Learning Intern}
+      {Angeles Investors}
+      {Jan 2026 -- May 2026}
+      {New York City, NY}
+
+      \vspace{5pt}
+
+      \resumeItemListStart
+        \resumeItem{Productized a GPT-4o \textbf{multi-agent research workflow} leading to a \textbf{\$500K pre-seed deal} at \$48M pre-money.}
+        \resumeItem{Deployed an \textbf{asynchronous FastAPI} ingestion service via \textbf{Docker}, streaming structured results in real time.}
+      \resumeItemListEnd
+
+    \resumeOneLineHeading
+      {President}
+      {Society of Hispanic Professional Engineers (SHPE)}
+      {Sep 2025 -- May 2026 }
+      {Newark, NJ}
+
+      \vspace{5pt}
+
+      \resumeItemListStart
+        \resumeItem{Led 13 officers to raise\textbf{\$40,000} across \textbf{90+} events year-round, growing membership to a record \textbf{250+}.}
+        \resumeItem{Architected and shipped the chapter's \textbf{first iOS app} in \textbf{27 days} leading 3 engineers, scaling to \textbf{200+ users} in its \textbf{first month} with event registration, member details, and mentorship-program features.}
+      \resumeItemListEnd
+
+    \resumeOneLineHeading
+      {AI/ML Intern}
+      {Apple}
+      {May 2025 -- Aug 2025}
+      {Cupertino, CA}
+
+      \vspace{5pt}
+
+      \resumeItemListStart
+        \resumeItem{Deployed a \textbf{LangGraph} agent orchestrating \textbf{RAG} retrieval and \textbf{MCP} tool calls over Apple Pay Merchant technical docs.}
+        \resumeItem{Built \textbf{Qdrant} \textbf{multilingual semantic search} and \textbf{GraphQL} integrations over internal systems.}
+        \resumeItem{Built an \textbf{LLM evaluation pipeline} scoring trajectories, groundedness, hallucination; engineers approved outputs.}
+      \resumeItemListEnd
+
+       \resumeOneLineHeading
+      {Software Engineering Intern}
+      {Caterpillar Inc.}
+      {May 2024 -- Aug 2024}
+      {Chicago, IL}
+
+      \vspace{5pt}
+
+      \resumeItemListStart
+        \resumeItem{Implemented a complete \textbf{Apache Spark ETL} workflow for fleet management: validation, \textbf{PostgreSQL} storage, \textbf{CI/CD}.}
+        \resumeItem{Served pipeline outputs through \textbf{FastAPI} backend microservices at \textbf{sub-100ms} latency for 10K+ daily requests.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {Evolv $|$ \textnormal{\small \href{https://devpost.com/software/kv-cache-on-this}{\underline{Devpost}}}}{Flask, NumPy, Pandas, Python}
+
+      \vspace{3pt}
+
+      \resumeItemListStart
+        \resumeItem{Placed \textbf{1st of 546} teams at HackPrinceton, building an entire backend and predictive modeling system in under 12 hours.}
+        \resumeItem{Built a \textbf{geospatial stochastic simulation} platform to forecast long-term regional impact.}
+        \resumeItem{Productionized a \textbf{real-time Kubernetes pipeline} serving LLM-generated reports end-to-end in under 5 seconds.}
+        \resumeItemListEnd
+
+    \resumeProjectHeading
+      {Founder - HAI $|$ \textnormal{\small \href{https://pleyva2004.github.io/HAI/}{\underline{Demo}}}}{Transformers, PyTorch, pgvector, Redis, Docker, FastAPI, LangGraph, Python }
+
+      \vspace{5pt}
+
+      \resumeItemListStart
+        \resumeItem{Commercialized an AI-powered SAT prep platform, selling to NJ tutoring centers supporting \textbf{600 students} concurrently.}
+        \resumeItem{Built \textbf{multimodal} input/output \textbf{pipelines} for PDFs, images, and text, combining \textbf{OCR}, \textbf{pgvector} semantic retrieval, and GPT-4o prompt orchestration.}
+        \resumeItem{Implemented a \textbf{symbolic verifier} for mathematical reasoning on CoT and built the \textbf{Reinforcement Learning} loop.}
+      \resumeItemListEnd
+
+      \vspace{5pt}
+
+    \resumeProjectHeading
+      {Criteo Uplift: Large-Scale Causal ML $|$ \textnormal{\small \href{https://github.com/pleyva2004/causalml-criteo}{\underline{GitHub}} $|$ \href{https://www.kaggle.com/datasets/arashnic/uplift-modeling}{\underline{Kaggle}}}}{LightGBM, EconML, scikit-learn, statsmodels, Python}
+
+      \vspace{5pt}
+
+      \resumeItemListStart
+        \resumeItem{Trained LR, RF, and \textbf{LightGBM} on \textbf{14M} ad-experiment users (0.29\% conversions): \textbf{PR-AUC 0.226}, 78$\times$ base rate.}
+        \resumeItem{\textbf{X-learner} uplift targeting found \textbf{60\% more} incremental visits than conversion-probability targeting at a 5\% budget.}
+        \resumeItemListEnd
+
+    \resumeProjectHeading
+      {Scholastic-LLM: On-Device Distillation $|$ \textnormal{\small \href{https://github.com/pleyva2004/scholastic-llm}{\underline{GitHub}} $|$ \href{https://huggingface.co/spaces/pleyva2004/scholastic-llm-demo}{\underline{Hugging Face}}}}{MLX, PEFT, Hugging Face, Python}
+
+      \vspace{3pt}
+
+      \resumeItemListStart
+        \resumeItem{Distilled \textbf{Claude Sonnet 4.6} into an \textbf{8-bit Qwen 2.5 7B} via on-device \textbf{LoRA} in 12.7 GB, lifting task score \textbf{258\%}.}
+        \resumeItem{Built reproducible evals over 5 checkpoints; traced \textbf{DPO}'s zero gain to preference saturation; shipped best \textbf{SFT}.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \footnotesize{\item{
+      \textbf{Languages}{: Python, SQL, Swift, C++, JavaScript/TypeScript} \\
+      \textbf{AI \& Agent Infrastructure}{: LangGraph, MCP, RAG, Qdrant, pgvector, LLM evaluation, tool calling, multi-agent systems} \\
+      \textbf{Backend \& Data Infrastructure}{: FastAPI (async), REST, GraphQL, PostgreSQL, Redis, Apache Spark, ETL, NumPy, Pandas} \\
+      \textbf{Developer Infrastructure}{: Docker, Kubernetes, CI/CD, Git} \\
+      \textbf{ML Frameworks}{: PyTorch, TensorFlow, Hugging Face Transformers, PEFT, scikit-learn, XGBoost, LightGBM}
+    }}
+  \end{itemize}
+
+%-------------------------------------------
+\end{document}
