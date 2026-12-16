@@ -1,4 +1,7 @@
-# Software Engineer - Machine Learning and Intelligent Engineering Workflows (Apple, assumed)
+# Software Engineer - Machine Learning and Intelligent Engineering Workflows (Apple: AirPlay, FaceTime, Screen Sharing team)
+
+## Team
+Our team builds the real-time audio and video software behind features such as AirPlay, FaceTime and Screen Sharing, used by more than a billion people. We are looking for a proactive engineer to bring Machine Learning (ML) to these features, with models that learn on device while protecting user privacy. You will also apply AI to how we build software, creating agents and tools that make our engineers more productive.
 
 ## Description
 You will apply ML across our media ecosystem, from training and evaluating models to integrating them on device and measuring their impact in the real world. The role also includes building AI agents that make our engineers more productive, from writing and fixing code to automating ML experimentation. Working closely with software, quality, ML and infrastructure teams, you will take ideas from prototype to product.
