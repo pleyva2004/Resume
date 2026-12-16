@@ -113,7 +113,7 @@
 \section{Summary}
   \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-      Software engineer who trains, evaluates, and deploys \textbf{ML models}, fine-tunes \textbf{LLMs on device} with \textbf{MLX}, and prototypes \textbf{on-device agents} in \textbf{Swift}. Builds \textbf{AI agents}, from \textbf{coding-agent harnesses} for engineering workflows to \textbf{multi-agent systems} and \textbf{LLM evals}. Two-time \textbf{Apple} AI/ML intern; presented to \textbf{Apple VPs} and venture partners.
+      Software engineer who trains, evaluates, and deploys \textbf{ML models}, fine-tunes \textbf{LLMs on device} with \textbf{MLX}, and prototypes \textbf{on-device agents} in \textbf{Swift}. Builds \textbf{AI agents} for engineering workflows that \textbf{review PRs}, \textbf{fix failing tests}, and \textbf{launch experiments}. Two-time \textbf{Apple} AI/ML intern; presented to \textbf{Apple VPs} and venture partners.
     }}
   \end{itemize}
   \vspace{-5pt}
@@ -131,9 +131,9 @@
       \vspace{1pt}
 
       \resumeItemListStart
-        \resumeItem{Developing \textbf{coding} and marketing \textbf{agent harnesses} end to end on \textbf{self-hosted Qwen} with \textbf{Claude Code} and an \textbf{automated test suite}, testing \textbf{16-bit} models for heavy reasoning and \textbf{8-bit} for lighter steps.}
-        \resumeItem{Building marketing ML models for \textbf{customer segmentation}, \textbf{churn prediction}, and campaign response.}
-        \resumeItem{Scoped the \textbf{AI roadmap} with the CEO and CTO across acquisition, retention, and clinician capacity, with metrics.}
+        \resumeItem{Developing a \textbf{coding agent} for \textbf{developer productivity} on \textbf{self-hosted Qwen} that \textbf{reviews pull requests}, \textbf{analyzes test failures}, and \textbf{fixes bugs}, with an \textbf{automated test suite}; testing \textbf{16-bit} vs. \textbf{8-bit} models by reasoning load.}
+        \resumeItem{Building a marketing agent and ML models for \textbf{customer segmentation}, \textbf{churn prediction}, and campaign response.}
+        \resumeItem{Scoped a \textbf{cross-functional AI roadmap} with the CEO and CTO across acquisition, retention, and clinician capacity.}
       \resumeItemListEnd
 
     \resumeOneLineHeading
@@ -145,9 +145,9 @@
       \vspace{1pt}
 
       \resumeItemListStart
-        \resumeItem{Built a \textbf{PyTorch} pipeline with \textbf{Claude Code} classifying \textbf{144 GPT-2 heads}; 74\% fall back to the first token when idle.}
+        \resumeItem{Classified \textbf{144 GPT-2 heads} in \textbf{PyTorch}, finding 74\% fall back to the first token when idle.}
         \resumeItem{Tested 3,000 rare, common, and byte-free token sequences; 15 heads behaved oppositely in early vs. late layers.}
-        \resumeItem{Designing and running \textbf{causal experiments} over 1.2M sequences to isolate what drives the attention shift.}
+        \resumeItem{Automating \textbf{causal experiments} over 1.2M sequences with \textbf{Claude Code} agents that launch the runs.}
       \resumeItemListEnd
 
     \resumeOneLineHeading
@@ -214,9 +214,9 @@
       \vspace{1pt}
 
       \resumeItemListStart
-        \resumeItem{Owned and built end-to-end \textbf{time-series models} for autonomous-tractor \textbf{predictive maintenance}, from feature engineering to deployment, forecasting \textbf{hardware failures} with \textbf{85\% recall}.}
-        \resumeItem{Built a \textbf{pytest}-tested \textbf{Apache Spark ETL} pipeline for fleet data, with validation, \textbf{PostgreSQL}, and \textbf{CI/CD}.}
-        \resumeItem{Served pipeline outputs through \textbf{FastAPI} microservices, handling 10K+ daily requests at \textbf{sub-100ms} latency.}
+        \resumeItem{Owned autonomous-tractor \textbf{predictive maintenance} end to end, stacking \textbf{time-series} sensor forecasts into an \textbf{XGBoost} failure classifier with lag and rolling-window features from engine and hydraulic telemetry: \textbf{85\% recall}.}
+        \resumeItem{Monitored \textbf{live fleet data}: recall, precision, and alert lead time vs. maintenance logs, plus forecast error and \textbf{data drift}.}
+        \resumeItem{Built a \textbf{Spark ETL} pipeline with \textbf{pytest} and \textbf{CI/CD}, served via \textbf{FastAPI} at \textbf{sub-100ms} for 10K+ daily requests.}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
@@ -271,8 +271,8 @@
 \section{Skills}
   \begin{itemize}[leftmargin=0.15in, label={}]
     \footnotesize{\item{
-      \textbf{Languages \& Apple}{: Python, Swift, C++, SQL; Foundation Models, Core ML, Speech, Vision, SwiftUI, Xcode} \\
-      \textbf{ML \& Training}{: PyTorch, MLX, Hugging Face, LoRA, SFT, DPO, reinforcement learning, scikit-learn, LightGBM, time series} \\
+      \textbf{Languages \& Apple}{: Python, Swift, SQL; Foundation Models, Core ML, Speech, Vision, SwiftUI, Xcode} \\
+      \textbf{ML \& Training}{: PyTorch, MLX, Hugging Face, LoRA, SFT, DPO, reinforcement learning, scikit-learn, XGBoost, LightGBM, time series} \\
       \textbf{Agents \& Evals}{: Claude Code, multi-agent systems, tool calling, MCP, LangGraph, LangChain, LlamaIndex, LLM benchmarks} \\
       \textbf{Infrastructure}{: GCP, Docker, Kubernetes, Airflow, CI/CD, pytest, FastAPI, Apache Spark, PostgreSQL, Qdrant, pgvector}
     }}
