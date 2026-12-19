@@ -17,7 +17,7 @@
 \usepackage{enumitem}
 
 % Clean, balanced list spacing with grid alignment
-\setlist[itemize]{topsep=1.25pt, itemsep=1.55pt, parsep=0pt, partopsep=0pt}
+\setlist[itemize]{topsep=1.25pt, itemsep=2.55pt, parsep=0pt, partopsep=0pt}
 
 \usepackage[hidelinks]{hyperref}
 \usepackage{fancyhdr}
@@ -74,7 +74,7 @@
 }
 
 \newcommand{\resumeClientHeading}[2]{
-  \vspace{4pt}\par
+  \vspace{5.5pt}\par
   \hspace{0.15in}\begin{tabular*}{\dimexpr0.97\textwidth-0.15in\relax}[t]{l@{\extracolsep{\fill}}r}
     \textbf{\small #1} & \small #2 \\
   \end{tabular*}\vspace{-1pt}
@@ -149,16 +149,16 @@
 
       \resumeClientHeading{Angeles Ventures $|$ \textnormal{Client 2}}{New York City, NY}
       \resumeItemListStart
-        \resumeItem{Built a multi-agent startup screener with portfolio managers, helping inform a \char36{}500K investment.}
-        \resumeItem{Cut due diligence from one week to one day by deploying an asynchronous FastAPI streaming service in Docker.}
-        \resumeItem{Used portfolio managers' feedback to add confidence scores and source links for human review of investor matches.}
+        \resumeItem{Built a multi-agent platform that 20+ analysts use to screen 1,000+ startups monthly. It informed a \char36{}500K investment.}
+        \resumeItem{Automated founder and investor research in Airtable, helping cut due diligence from a week to a day.}
+        \resumeItem{Used portfolio managers' feedback to add confidence scores and source links for reviewing investor matches.}
       \resumeItemListEnd
 
       \resumeClientHeading{Hilltop Tutoring Center $|$ \textnormal{Client 1}}{Summit, NJ}
       \resumeItemListStart
         \resumeItem{Built an SAT prep platform on GCP for 600 students with Claude Sonnet 4, multimodal RAG, LlamaIndex, and pgvector.}
         \resumeItem{Raised diagram accuracy from 23\% to 87\% by fine-tuning Qwen 2.5 7B with multimodal feedback on rendered diagrams.}
-        \resumeItem{Achieved over 98\% accuracy on 10,000+ generated SAT questions using symbolic verification and cross-model evaluation against five criteria.}
+        \resumeItem{Over 98\% of 10,000+ generated SAT questions passed symbolic verification. Two models checked five criteria.}
       \resumeItemListEnd
 
     \resumeOneLineHeading
@@ -171,7 +171,7 @@
       \resumeItemListStart
         \resumeItem{Using Claude Code agents to run and analyze causal experiments on GPT-2 across 1.2M token sequences.}
         \resumeItem{Classified 144 GPT-2 attention heads in PyTorch. When idle, 74\% attended to the first token.}
-        \resumeItem{Modeling looped transformers as discrete-time nonlinear dynamical systems. Studying whether changes between successive hidden states signal convergence.}
+        \resumeItem{Modeling looped transformers as nonlinear dynamical systems to test whether hidden-state changes signal convergence.}
       \resumeItemListEnd
 
     \resumeOneLineHeading
@@ -208,7 +208,6 @@
 
       \vspace{1pt}
       \resumeItemListStart
-        \resumeItem{Predicted tractor failures with 85\% recall using sensor forecasts and XGBoost. Monitored drift against fleet logs.}
         \resumeItem{Built a Spark pipeline and FastAPI service handling 10K+ requests daily with latency under 100 ms.}
       \resumeItemListEnd
 
@@ -223,7 +222,7 @@
 
       \vspace{3pt}
       \resumeItemListStart
-        \resumeItem{Built study-paper to turn papers into mathematical derivations and runnable Python experiments for six hardware tiers.}
+        \resumeItem{Built study-paper to turn research papers into Python experiments that automatically adapt to available hardware.}
         \resumeItem{Integrated write-latex to generate cited literature reviews and automated PDF compilation through GitHub Actions.}
       \resumeItemListEnd
 
@@ -232,7 +231,7 @@
 
       \vspace{3pt}
       \resumeItemListStart
-        \resumeItem{Built a Python API with the Claude Agent SDK to stream environmental impact reports in under~5~seconds.}
+        \resumeItem{Streamed impact reports in under 5 seconds with the Claude Agent SDK, caching data and retrying throttled requests.}
         \resumeItem{Presented Evolv across roughly 25\% of NJ counties, contributing to the cancellation of two proposed data center projects.}
       \resumeItemListEnd
 
