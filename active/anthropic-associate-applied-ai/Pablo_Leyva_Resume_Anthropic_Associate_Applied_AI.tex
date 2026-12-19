@@ -1,0 +1,269 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage[top=0.3in, bottom=0.3in, left=0.6in, right=0.6in]{geometry}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{xcolor}
+\usepackage{enumitem}
+
+% Clean, balanced list spacing with grid alignment
+\setlist[itemize]{topsep=1.5pt, itemsep=1.5pt, parsep=0pt, partopsep=0pt}
+
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{setspace}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\setlength{\footskip}{4pt}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+\hypersetup{pdftitle={Pablo Leyva - Associate Applied AI},pdfauthor={Pablo Leyva}}
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{\item\small{{#1}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #4} \\
+      {#2} & \textit{\small #3} \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+\newcommand{\resumeOneLineHeading}[4]{
+  \vspace{3pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1}, \textit{#2} & \small #3 $|$ #4 \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+\newcommand{\resumeClientHeading}[3]{
+  \vspace{4pt}\par
+  \hspace{0.15in}\begin{tabular*}{\dimexpr0.97\textwidth-0.15in\relax}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{\small #1} & \small #2 $|$ #3 \\
+  \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeSkillLabel}[1]{\makebox[1.35in][l]{\textbf{#1}}}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{
+  \begin{itemize}[leftmargin=0.15in, label={}]
+}
+
+\newcommand{\resumeSubHeadingListEnd}{
+  \end{itemize}
+}
+
+\newcommand{\resumeItemListStart}{
+  \begin{itemize}[leftmargin=0.25in]
+}
+
+\newcommand{\resumeItemListEnd}{
+  \end{itemize}\vspace{-3pt}
+}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+\setstretch{1.0}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge Pablo Leyva} \\ \vspace{1pt}
+    \small
+    \href{mailto:pl33@njit.edu}{\underline{pl33@njit.edu}} $|$
+    908-525-6062 $|$
+    \href{https://linkedin.com/in/pablo-leyva}{\underline{linkedin.com/in/pablo-leyva}} $|$
+    \href{https://pabloleyva.io}{\underline{pabloleyva.io}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+      Applied AI engineer and founder of \textbf{Levrok Labs}. Built agents for Siri and Apple Pay during \textbf{two Apple internships}. Published reusable \textbf{Claude Code skills} and helped investors cut due diligence from a week to \textbf{one day}.
+    }}
+  \end{itemize}
+  \vspace{-5pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {Founder \& Applied AI Engineer, \textnormal{\textit{Levrok Labs}}}
+      {Client Engagements}
+
+      \resumeClientHeading{Tuyo Health}{Dec 2026 -- May 2027}{New York City, NY}
+      \resumeItemListStart
+        \resumeItem{Defined an \textbf{AI roadmap} with the CEO and CTO for patient acquisition, retention, and clinician capacity.}
+        \resumeItem{Building a \textbf{marketing agent} and models to segment patients, predict churn, and estimate campaign response.}
+        \resumeItem{Developing a \textbf{coding agent} on self-hosted Qwen to review pull requests and fix failing tests. Benchmarking \textbf{8-bit and 16-bit} models to compare code quality and compute cost.}
+      \resumeItemListEnd
+
+      \resumeClientHeading{\href{https://github.com/pleyva2004/HAI}{Hilltop Tutoring Center}}{Sep 2024 -- May 2025}{Summit, NJ}
+      \resumeItemListStart
+        \resumeItem{Built an \textbf{SAT practice platform for 600 students} on GCP. Used \textbf{multimodal RAG} with GPT-4o, LlamaIndex, and pgvector to generate personalized questions and explanations from sample exams and diagrams.}
+        \resumeItem{Raised diagram accuracy from \textbf{23\% to 87\%} by training \textbf{Qwen 2.5 7B} to generate drawing code. Used GPT-4o to review each rendered image and correct the code for the next training round.}
+        \resumeItem{Built a \textbf{symbolic verifier} to check the mathematical validity of every generated question and answer.}
+      \resumeItemListEnd
+
+    \resumeOneLineHeading
+      {Research Engineer}
+      {\href{https://kieranamurphy.com/}{NJIT Mechanistic Interpretability Lab}}
+      {Aug 2026 -- Present}
+      {Newark, NJ}
+
+      \vspace{1pt}
+      \resumeItemListStart
+        \resumeItem{Using \textbf{Claude Code} agents to run and analyze causal experiments on GPT-2 across \textbf{1.2M token sequences}.}
+        \resumeItem{Classified \textbf{144 GPT-2 attention heads} in PyTorch and found that 74\% attend to the first token when idle.}
+      \resumeItemListEnd
+
+    \resumeOneLineHeading
+      {AI/ML Intern}
+      {Apple}
+      {May 2026 -- Aug 2026}
+      {Cupertino, CA}
+
+      \vspace{1pt}
+      \resumeItemListStart
+        \resumeItem{Built a \textbf{Siri shopping agent} in Swift that used event passes to anticipate what users might need to buy.}
+        \resumeItem{Combined speech transcripts and on-screen context in LLM prompts to resolve \textbf{91\% of spoken references}.}
+        \resumeItem{Implemented \textbf{tool calling and recursive subagents} with Apple's Foundation Models framework. The on-device prototype completed \textbf{31 of 40} product search and recommendation tasks.}
+      \resumeItemListEnd
+
+    \resumeOneLineHeading
+      {Machine Learning Intern}
+      {Angeles Investors}
+      {Jan 2026 -- May 2026}
+      {New York City, NY}
+
+      \vspace{1pt}
+      \resumeItemListStart
+        \resumeItem{Partnered with portfolio managers to build a \textbf{GPT-4o multi-agent} tool for screening startups. The team used it to evaluate a \textbf{\char36{}500K pre-seed investment}.}
+        \resumeItem{Cut due diligence from \textbf{one week to one day} by deploying an asynchronous \textbf{FastAPI} streaming service in Docker.}
+      \resumeItemListEnd
+
+    \resumeOneLineHeading
+      {AI Product \& Strategy Intern}
+      {Apple}
+      {May 2025 -- Aug 2025}
+      {Cupertino, CA}
+
+      \vspace{1pt}
+      \resumeItemListStart
+        \resumeItem{Presented an \textbf{Apple Pay} shopping agent to Apple VPs and demonstrated purchase approval with \textbf{Touch ID}.}
+        \resumeItem{Built a \textbf{LangGraph} assistant for Apple Pay integration questions. Connected merchant documentation through \textbf{MCP} and GraphQL and added multilingual search with \textbf{Qdrant}.}
+        \resumeItem{Built \textbf{LLM evaluations} and regression tests for tool-call success, execution paths, and factual grounding.}
+      \resumeItemListEnd
+
+    \resumeOneLineHeading
+      {Software Engineering Intern}
+      {Caterpillar Inc.}
+      {May 2024 -- Aug 2024}
+      {Chicago, IL}
+
+      \vspace{1pt}
+      \resumeItemListStart
+        \resumeItem{Predicted tractor failures with \textbf{85\% recall} using sensor forecasts and XGBoost. Monitored drift against fleet logs.}
+        \resumeItem{Built a \textbf{Spark} pipeline and served results through \textbf{FastAPI} at \textbf{10K+ requests per day} with sub-100 ms latency.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {Claude Code Skills $|$ \textnormal{\small \href{https://github.com/pleyva2004/claude-skill-study-paper}{\underline{study-paper}} $|$ \href{https://github.com/pleyva2004/claude-skill-write-latex}{\underline{write-latex}}}}{Python, PyTorch, GitHub Actions}
+
+      \vspace{3pt}
+      \resumeItemListStart
+        \resumeItem{Built \textbf{study-paper} to turn research papers into worked derivations and runnable Python experiments. The skill detects available hardware to choose between CPU examples and larger PyTorch runs.}
+        \resumeItem{Adapted a LaTeX prompt into \textbf{write-latex}, a reusable skill that study-paper calls to generate cited literature reviews.}
+        \resumeItem{Documented setup and usage for both skills and added a \textbf{GitHub Actions} workflow to compile reports into PDFs.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {Evolv $|$ HackPrinceton, Best Predictive Intelligence $|$ \textnormal{\small \href{https://devpost.com/software/kv-cache-on-this}{\underline{Devpost}}}}{Claude Agent SDK, Flask, Kubernetes}
+
+      \vspace{3pt}
+      \resumeItemListStart
+        \resumeItem{Built a \textbf{Python API} that streamed Claude reports on data center energy and water use in \textbf{under 5 seconds}.}
+        \resumeItem{Showed \textbf{New Jersey residents} how to compare the impact of proposed data centers on their local power grid.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {SHPE Chapter iOS App $|$ \textnormal{\small \href{https://apps.apple.com/us/app/shpe-njit/id6757627370}{\underline{App Store}}}}{Swift, SwiftUI, Xcode}
+
+      \vspace{3pt}
+      \resumeItemListStart
+        \resumeItem{Led three engineers to ship an RSVP and QR check-in app in \textbf{27 days}. Reached \textbf{200+ users in the first month}.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \footnotesize{\item{
+      \resumeSkillLabel{Languages \& APIs}Python, Swift, SQL, FastAPI, REST, GraphQL \\
+      \resumeSkillLabel{Agents \& Evaluation}Claude Agent SDK, Claude Code, MCP, LangGraph, LlamaIndex, tool calling, RAG, LLM evaluation \\
+      \resumeSkillLabel{ML \& Infrastructure}PyTorch, MLX, Qdrant, pgvector, PostgreSQL, GCP, Docker, Kubernetes, Airflow, pytest, CI/CD
+    }}
+  \end{itemize}
+  \vspace{-5pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \item
+      \textbf{B.S. Mathematical Sciences}, \small Computer Science Minor, \normalsize\textit{New Jersey Institute of Technology} \hfill \small Expected May 2027
+  \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
+
