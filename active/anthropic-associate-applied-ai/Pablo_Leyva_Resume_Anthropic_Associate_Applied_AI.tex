@@ -17,7 +17,7 @@
 \usepackage{enumitem}
 
 % Clean, balanced list spacing with grid alignment
-\setlist[itemize]{topsep=1.5pt, itemsep=1.5pt, parsep=0pt, partopsep=0pt}
+\setlist[itemize]{topsep=1.25pt, itemsep=1.25pt, parsep=0pt, partopsep=0pt}
 
 \usepackage[hidelinks]{hyperref}
 \usepackage{fancyhdr}
@@ -144,8 +144,8 @@
 
       \resumeClientHeading{\href{https://github.com/pleyva2004/HAI}{Hilltop Tutoring Center} $|$ \textnormal{Client 1}}{Summit, NJ}
       \resumeItemListStart
-        \resumeItem{Built an SAT practice platform for \textbf{600 students} on GCP. Used \textbf{multimodal RAG} with GPT-4o, LlamaIndex, and pgvector to generate personalized questions and explanations from sample exams and diagrams.}
-        \resumeItem{Raised diagram accuracy from \textbf{23\% to 87\%} by training \textbf{Qwen 2.5 7B} to generate drawing code. Used GPT-4o to review each rendered image and correct the code for the next training round.}
+        \resumeItem{Built an SAT practice platform for \textbf{600 students} on GCP. Integrated \textbf{Claude Sonnet 4} with multimodal RAG, LlamaIndex, and pgvector to generate and validate personalized practice questions.}
+        \resumeItem{Raised diagram accuracy from \textbf{23\% to 87\%} by fine-tuning \textbf{Qwen 2.5 7B} through a multimodal feedback loop that evaluated rendered diagrams and corrected generation errors.}
         \resumeItem{Built a \textbf{symbolic verifier} to check the mathematical validity of every generated question and answer.}
       \resumeItemListEnd
 
@@ -182,7 +182,7 @@
 
       \vspace{1pt}
       \resumeItemListStart
-        \resumeItem{Partnered with portfolio managers to build a \textbf{GPT-4o multi-agent} tool for screening startups. The team used it to evaluate a \textbf{\char36{}500K pre-seed investment}.}
+        \resumeItem{Partnered with portfolio managers to architect a \textbf{multi-agent screening system} for startup due diligence, supporting a \textbf{\char36{}500K pre-seed investment}.}
         \resumeItem{Cut due diligence from \textbf{one week to one day} by deploying an asynchronous \textbf{FastAPI} streaming service in Docker.}
       \resumeItemListEnd
 
@@ -232,7 +232,7 @@
 
       \vspace{3pt}
       \resumeItemListStart
-        \resumeItem{Built a \textbf{Python API} that streamed Claude reports on data center energy and water use in \textbf{under 5 seconds}.}
+        \resumeItem{Built a streaming Python API using the \textbf{Claude Agent SDK} to generate environmental impact reports in \textbf{under~5~seconds}.}
         \resumeItem{Presented Evolv to residents in \textbf{roughly 25\% of New Jersey's counties}, helping them secure the cancellation of every suburban data center project covered in the presentations.}
       \resumeItemListEnd
 
