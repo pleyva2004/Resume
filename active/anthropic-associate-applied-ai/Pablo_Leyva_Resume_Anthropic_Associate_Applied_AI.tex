@@ -17,7 +17,7 @@
 \usepackage{enumitem}
 
 % Clean, balanced list spacing with grid alignment
-\setlist[itemize]{topsep=0.75pt, itemsep=0.75pt, parsep=0pt, partopsep=0pt}
+\setlist[itemize]{topsep=1.25pt, itemsep=1.55pt, parsep=0pt, partopsep=0pt}
 
 \usepackage[hidelinks]{hyperref}
 \usepackage{fancyhdr}
@@ -56,28 +56,28 @@
     \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & \textit{\small #4} \\
       {#2} & \textit{\small #3} \\
-    \end{tabular*}\vspace{-3pt}
+    \end{tabular*}\vspace{-1pt}
 }
 
 \newcommand{\resumeProjectHeading}[2]{
   \vspace{1pt}\item
     \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & \textit{\small #2} \\
-    \end{tabular*}\vspace{-3pt}
+    \end{tabular*}\vspace{-1pt}
 }
 
 \newcommand{\resumeOneLineHeading}[4]{
   \vspace{3pt}\item
     \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1}, \textit{#2} & \small #3 $|$ #4 \\
-    \end{tabular*}\vspace{-3pt}
+    \end{tabular*}\vspace{-1pt}
 }
 
 \newcommand{\resumeClientHeading}[2]{
   \vspace{4pt}\par
   \hspace{0.15in}\begin{tabular*}{\dimexpr0.97\textwidth-0.15in\relax}[t]{l@{\extracolsep{\fill}}r}
     \textbf{\small #1} & \small #2 \\
-  \end{tabular*}\vspace{-2pt}
+  \end{tabular*}\vspace{-1pt}
 }
 
 \newcommand{\resumeSkillLabel}[1]{\makebox[1.35in][l]{\textbf{#1}}}
@@ -99,14 +99,14 @@
 }
 
 \newcommand{\resumeItemListEnd}{
-  \end{itemize}\vspace{-3pt}
+  \end{itemize}\vspace{-1pt}
 }
 
 %-------------------------------------------
 %%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \begin{document}
-\setstretch{0.935}
+\setstretch{0.96}
 
 %----------HEADING----------
 \begin{center}
@@ -137,41 +137,41 @@
 
       \vspace{2pt}
       \resumeItemListStart
-        \resumeItem{Leading AI consulting engagements across healthcare, venture capital, and education. Partnering with executives and client teams to define requirements, build proofs of concept, and support deployment.}
+        \resumeItem{Leading AI consulting in healthcare, VC, and education. Helping executives and teams scope, prototype, and deploy AI.}
       \resumeItemListEnd
 
       \resumeClientHeading{Tuyo Health $|$ \textnormal{Client 3}}{New York City, NY}
       \resumeItemListStart
-        \resumeItem{Conducted technical discovery sessions with the CEO and CTO, identifying five potential AI initiatives across patient acquisition, retention, and clinician capacity.}
+        \resumeItem{Led technical discovery with the CEO and CTO, finding 5 AI uses in patient acquisition, retention, and clinician capacity.}
         \resumeItem{Building a marketing agent and models to segment patients, predict churn, and estimate campaign response.}
-        \resumeItem{Developing a coding agent on self-hosted Qwen that reviews 30 pull requests per day and resolves 93\% of failing tests.}
+        \resumeItem{Developing a self-hosted Qwen coding agent that reviews 30 pull requests daily and resolves 93\% of test failures.}
       \resumeItemListEnd
 
       \resumeClientHeading{Angeles Ventures $|$ \textnormal{Client 2}}{New York City, NY}
       \resumeItemListStart
-        \resumeItem{Built a multi-agent screening tool with portfolio managers to evaluate startups, supporting a \char36{}500K investment.}
+        \resumeItem{Built a multi-agent startup screener with portfolio managers, helping inform a \char36{}500K investment.}
         \resumeItem{Cut due diligence from \textbf{one week to one day} by deploying an asynchronous FastAPI streaming service in Docker.}
         \resumeItem{Used portfolio managers' feedback to add confidence scores and source links for human review of investor matches.}
       \resumeItemListEnd
 
-      \resumeClientHeading{\href{https://github.com/pleyva2004/HAI}{Hilltop Tutoring Center} $|$ \textnormal{Client 1}}{Summit, NJ}
+      \resumeClientHeading{Hilltop Tutoring Center $|$ \textnormal{Client 1}}{Summit, NJ}
       \resumeItemListStart
-        \resumeItem{Built an SAT practice platform for 600 students on GCP. Integrated Claude Sonnet 4 with multimodal RAG, LlamaIndex, and pgvector to generate and validate personalized practice questions.}
-        \resumeItem{Raised diagram accuracy from \textbf{23\% to 87\%} by fine-tuning Qwen 2.5 7B through a multimodal feedback loop that evaluated rendered diagrams and corrected generation errors.}
-        \resumeItem{Achieved over 98\% correctness on generated SAT questions by combining symbolic verification with two independent models. Built an evaluation framework to check five criteria and track model agreement.}
+        \resumeItem{Built an SAT prep platform on GCP for 600 students with Claude Sonnet 4, multimodal RAG, LlamaIndex, and pgvector.}
+        \resumeItem{Raised diagram accuracy from \textbf{23\% to 87\%} by fine-tuning Qwen 2.5 7B with multimodal feedback on rendered diagrams.}
+        \resumeItem{Generated personalized SAT questions with over 98\% accuracy. Built an evaluation framework using symbolic checks and two independent models to assess five criteria and track agreement.}
       \resumeItemListEnd
 
     \resumeOneLineHeading
       {Research Engineer}
-      {\href{https://kieranamurphy.com/}{NJIT Mechanistic Interpretability Lab}}
+      {NJIT Mechanistic Interpretability Lab}
       {Aug 2026 -- Present}
       {Newark, NJ}
 
       \vspace{1pt}
       \resumeItemListStart
         \resumeItem{Using Claude Code agents to run and analyze causal experiments on GPT-2 across 1.2M token sequences.}
-        \resumeItem{Classified 144 GPT-2 attention heads in PyTorch and found that 74\% attend to the first token when idle.}
-        \resumeItem{Modeling looped transformers as discrete-time nonlinear dynamical systems and exploring a convergence criterion based on changes between successive hidden states.}
+        \resumeItem{Classified 144 GPT-2 attention heads in PyTorch. When idle, 74\% attended to the first token.}
+        \resumeItem{Modeling looped transformers as discrete-time nonlinear dynamical systems. Studying whether changes between successive hidden states signal convergence.}
       \resumeItemListEnd
 
     \resumeOneLineHeading
@@ -182,9 +182,9 @@
 
       \vspace{1pt}
       \resumeItemListStart
-        \resumeItem{Built a Commerce Agent that used event passes to anticipate what users might need to buy.}
-        \resumeItem{Combined speech transcripts and on-screen context in LLM prompts to resolve \textbf{91\% of spoken references}.}
-        \resumeItem{Implemented tool calling and recursive subagents with Apple's Foundation Models framework. The on-device prototype completed 31 of 40 product search and recommendation tasks.}
+        \resumeItem{Built an on-device Commerce Agent with Apple's Foundation Models framework to infer shopping needs from event passes.}
+        \resumeItem{Resolved \textbf{91\% of spoken references} by combining speech transcripts and on-screen context in LLM prompts.}
+        \resumeItem{Added tool calling and recursive subagents. The prototype completed 31 of 40 product search and recommendation tasks.}
       \resumeItemListEnd
 
     \resumeOneLineHeading
@@ -195,9 +195,9 @@
 
       \vspace{1pt}
       \resumeItemListStart
-        \resumeItem{Presented a travel agent prototype to Apple VPs, demonstrating how model intelligence could turn personal context into tailored travel recommendations.}
-        \resumeItem{Built a LangGraph assistant for Apple Pay integration questions. Connected merchant documentation through MCP and GraphQL and added multilingual search with Qdrant.}
-        \resumeItem{Built LLM evaluations and regression tests for three areas---tool-call success, execution paths, and factual grounding.}
+        \resumeItem{Showed Apple VPs how a prototype AI travel agent used personal context to tailor trip recommendations.}
+        \resumeItem{Built a LangGraph assistant for Apple Pay merchant setup docs with MCP, GraphQL, and multilingual Qdrant search.}
+        \resumeItem{Built LLM evaluations and regression tests for tool-call success, execution paths, and factual grounding.}
       \resumeItemListEnd
 
     \resumeOneLineHeading
@@ -209,7 +209,7 @@
       \vspace{1pt}
       \resumeItemListStart
         \resumeItem{Predicted tractor failures with 85\% recall using sensor forecasts and XGBoost. Monitored drift against fleet logs.}
-        \resumeItem{Built a Spark pipeline and served results through FastAPI at 10K+ requests per day with sub-100 ms latency.}
+        \resumeItem{Built a Spark pipeline and FastAPI service handling 10K+ requests daily with latency under 100 ms.}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
@@ -233,7 +233,7 @@
       \vspace{3pt}
       \resumeItemListStart
         \resumeItem{Built a Python API with the Claude Agent SDK to stream environmental impact reports in under~5~seconds.}
-        \resumeItem{Presented Evolv to residents in roughly 25\% of New Jersey's counties, helping them secure the cancellation of every suburban data center project covered in the presentations.}
+        \resumeItem{Presented Evolv in roughly 25\% of NJ counties, helping residents stop every suburban data center proposal discussed.}
       \resumeItemListEnd
 
     \resumeProjectHeading
@@ -241,8 +241,8 @@
 
       \vspace{3pt}
       \resumeItemListStart
-        \resumeItem{Managed relationships with \textbf{20+ corporate partners}, university leaders, and alumni while leading a 13-person executive board serving 600+ members.}
-        \resumeItem{Led three engineers to launch a native iOS application in 27 days, reaching 200+ users in its first month.}
+        \resumeItem{Led a 13-person executive board for 600+ members. Managed ties to \textbf{20+ corporate partners}, NJIT leaders \& alumni.}
+        \resumeItem{Led three engineers to launch a native iOS app in 27 days, reaching 200+ users in its first month.}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
