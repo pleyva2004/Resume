@@ -73,10 +73,10 @@
     \end{tabular*}\vspace{-1pt}
 }
 
-\newcommand{\resumeClientHeading}[2]{
+\newcommand{\resumeClientHeading}[3]{
   \vspace{5.5pt}\par
   \hspace{0.15in}\begin{tabular*}{\dimexpr0.97\textwidth-0.15in\relax}[t]{l@{\extracolsep{\fill}}r}
-    \textbf{\small #1} & \small #2 \\
+    {\small \textbf{Client Engagement: #1} --- \textit{#2}} & \small #3 \\
   \end{tabular*}\vspace{-1pt}
 }
 
@@ -132,29 +132,26 @@
   \resumeSubHeadingListStart
 
     \resumeProjectHeading
-      {Founder, \textnormal{\textit{Levrok Labs}}}
-      {\textnormal{Sep 2024 -- Present}}
+      {Principal Forward Deployed Engineer \& Consultant \textnormal{\textbar} Levrok Labs}
+      {Sep 2024 -- Present}
+      \par\vspace{1.5pt}
+      {\small\itshape Leading technical discovery and pitching AI proofs of concept, generating five figures in revenue across three clients.\par}
 
-      \vspace{2pt}
-      \resumeItemListStart
-        \resumeItem{Leading technical discovery and pitching AI proofs of concept, generating five figures in revenue across three clients.}
-      \resumeItemListEnd
-
-      \resumeClientHeading{Tuyo Health $|$ \textnormal{Client 3}}{New York City, NY}
+      \resumeClientHeading{Tuyo Health \textnormal{\textbar\ \char36{}6M Pre-Seed}}{Patient Analytics \& Developer Tools}{New York City, NY}
       \resumeItemListStart
         \resumeItem{Led discovery with the CEO and CTO to find five AI opportunities in patient acquisition, retention and clinician capacity.}
         \resumeItem{Building a marketing agent and models to segment patients, predict churn, and estimate campaign response.}
         \resumeItem{Developing a coding agent on self-hosted Qwen that reviews 30 pull requests daily and resolves 93\% of test failures.}
       \resumeItemListEnd
 
-      \resumeClientHeading{Angeles Ventures $|$ \textnormal{Client 2}}{New York City, NY}
+      \resumeClientHeading{Angeles Ventures}{Startup Screening \& Due Diligence}{New York City, NY}
       \resumeItemListStart
         \resumeItem{Built a multi-agent platform that 20+ analysts use to screen 1,000+ startups monthly. It informed a \char36{}500K investment.}
         \resumeItem{Automated founder and investor research in Airtable, helping cut due diligence from a week to a day.}
         \resumeItem{Used pilot feedback from portfolio managers to add confidence scores and source links to investor matches.}
       \resumeItemListEnd
 
-      \resumeClientHeading{Hilltop Tutoring Center $|$ \textnormal{Client 1}}{Summit, NJ}
+      \resumeClientHeading{Hilltop Tutoring Center}{Personalized SAT Practice}{Summit, NJ}
       \resumeItemListStart
         \resumeItem{Built a platform on GCP that uses Claude Sonnet 4 and multimodal RAG to personalize SAT practice for 600 students.}
         \resumeItem{Tutors spent 83\% less time writing practice tests and questions outside lessons. Student test scores rose 15\%.}
